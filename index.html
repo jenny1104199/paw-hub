@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>毛孩小天地 | Paw Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    body {
+      background-color: #fff9f2;
+      color: #4a3f35;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #ff9f68;
+      color: white;
+      text-align: center;
+      padding: 2.5rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      background-color: #ff8243;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0.8rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      color: #d96b38;
+      font-size: 1.8rem;
+    }
+
+    .pet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .pet-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.2s;
+    }
+
+    .pet-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .pet-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .pet-info {
+      padding: 1.2rem;
+    }
+
+    .pet-info h3 {
+      margin-bottom: 0.5rem;
+      color: #333;
+    }
+
+    .pet-tag {
+      display: inline-block;
+      background: #ffe3d3;
+      color: #c85a26;
+      font-size: 0.85rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 20px;
+      margin-bottom: 0.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 0.8rem;
+      padding: 0.5rem 1.2rem;
+      background-color: #ff9f68;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover {
+      background-color: #e67e45;
+    }
+
+    .tips-box {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-top: 2rem;
+    }
+
+    .tips-box ul {
+      padding-left: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      background-color: #4a3f35;
+      color: #f5ebe0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🐾 毛孩小天地</h1>
+    <p>紀錄與分享可愛貓貓狗狗的快樂日常</p>
+  </header>
+
+  <nav>
+    <a href="#pets">認識毛孩</a>
+    <a href="#tips">照護小知識</a>
+    <a href="#contact">聯絡我們</a>
+  </nav>
+
+  <main class="container">
+    <section id="pets">
+      <h2 class="section-title">認識我們的毛孩</h2>
+      <div class="pet-grid">
+        <div class="pet-card">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="橘貓麻糬">
+          <div class="pet-info">
+            <span class="pet-tag">貓咪 • 2 歲</span>
+            <h3>麻糬 (Mochi)</h3>
+            <p>最喜歡在窗邊曬太陽、追逗貓棒，是家裡的睡覺冠軍。</p>
+            <button class="btn" onclick="sayHi('麻糬')">跟牠打招呼</button>
+          </div>
+        </div>
+
+        <div class="pet-card">
+          <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=600&q=80" alt="黃金獵犬豆豆">
+          <div class="pet-info">
+            <span class="pet-tag">狗狗 • 3 歲</span>
+            <h3>豆豆 (Doudou)</h3>
+            <p>個性溫柔親人，聽到「散步」兩個字就會開心地轉圈圈。</p>
+            <button class="btn" onclick="sayHi('豆豆')">跟牠打招呼</button>
+          </div>
+        </div>
+
+        <div class="pet-card">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=600&q=80" alt="法鬥布丁">
+          <div class="pet-info">
+            <span class="pet-tag">狗狗 • 1.5 歲</span>
+            <h3>布丁 (Pudding)</h3>
+            <p>好奇心超強的小吃貨，最愛的玩具是會發出啾啾聲的鴨子。</p>
+            <button class="btn" onclick="sayHi('布丁')">跟牠打招呼</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="tips-box">
+      <h2 class="section-title">日常照護小知識</h2>
+      <ul>
+        <li><strong>每日飲水：</strong>保持水碗清潔，每天更換新鮮飲用水。</li>
+        <li><strong>定期健康檢查：</strong>建議每年帶毛孩做一次基本健檢與疫苗施打。</li>
+        <li><strong>適當運動：</strong>每天安排散步或互動遊戲時間，維持身心健康。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>© 2026 毛孩小天地 Paw Hub | 使用 GitHub Pages 架設</p>
+  </footer>
+
+  <script>
+    function sayHi(petName) {
+      alert(petName + " 搖搖尾巴，開心地向你打招呼！🐾");
+    }
+  </script>
+
+</body>
+</html>
